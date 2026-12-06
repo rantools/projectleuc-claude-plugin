@@ -3,7 +3,7 @@
     "projectleuc": {
       "type": "http",
       "url": "https://kindhearted-ladybug-387.convex.site/mcp",
-      "headers": { "Authorization": "Bearer ${PROJECTLEUC_TOKEN}" }
+      "headers": { "Authorization": "Bearer ${user_config.token}" }
     }
   }
 }

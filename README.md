@@ -6,9 +6,7 @@ LEUC MCP server. Full setup: https://projectleuc.com/docs/claude
 
 ## Install
 
-1. Create a personal access token at https://projectleuc.com/dashboard/settings
-   and store it in the `PROJECTLEUC_TOKEN` environment variable (open a new
-   terminal afterwards).
+1. Create a personal access token at https://projectleuc.com/dashboard/settings.
 2. In Claude Code:
 
    ```
@@ -16,6 +14,9 @@ LEUC MCP server. Full setup: https://projectleuc.com/docs/claude
    /plugin install projectleuc@projectleuc
    ```
 
+   Claude Code asks for the token when the plugin is enabled and keeps it in
+   your system keychain. To change it later, open `/plugin`, pick
+   `projectleuc` and edit its settings.
 3. Run `/mcp` to check that `projectleuc` is connected.
 
 ## Use

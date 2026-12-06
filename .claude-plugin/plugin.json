@@ -1,8 +1,25 @@
 {
   "name": "projectleuc",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Publish Blender add-on versions and answer bug reports on Project LEUC from Claude Code.",
-  "author": { "name": "Project LEUC", "url": "https://projectleuc.com" },
+  "author": {
+    "name": "Project LEUC",
+    "url": "https://projectleuc.com"
+  },
   "homepage": "https://projectleuc.com/docs/claude",
-  "keywords": ["blender", "addon", "release", "changelog"]
+  "keywords": [
+    "blender",
+    "addon",
+    "release",
+    "changelog"
+  ],
+  "userConfig": {
+    "token": {
+      "type": "string",
+      "title": "Project LEUC token",
+      "description": "Your personal access token, from projectleuc.com/dashboard/settings",
+      "sensitive": true,
+      "required": true
+    }
+  }
 }
