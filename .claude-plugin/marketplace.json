@@ -1,0 +1,11 @@
+{
+  "name": "projectleuc",
+  "owner": { "name": "Project LEUC", "url": "https://projectleuc.com" },
+  "plugins": [
+    {
+      "name": "projectleuc",
+      "source": "./",
+      "description": "Publish Blender add-on versions and answer bug reports on Project LEUC from Claude Code."
+    }
+  ]
+}

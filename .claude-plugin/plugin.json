@@ -1,0 +1,8 @@
+{
+  "name": "projectleuc",
+  "version": "1.0.0",
+  "description": "Publish Blender add-on versions and answer bug reports on Project LEUC from Claude Code.",
+  "author": { "name": "Project LEUC", "url": "https://projectleuc.com" },
+  "homepage": "https://projectleuc.com/docs/claude",
+  "keywords": ["blender", "addon", "release", "changelog"]
+}

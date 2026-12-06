@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "projectleuc": {
+      "type": "http",
+      "url": "https://kindhearted-ladybug-387.convex.site/mcp",
+      "headers": { "Authorization": "Bearer ${PROJECTLEUC_TOKEN}" }
+    }
+  }
+}
