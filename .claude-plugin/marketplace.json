@@ -1,6 +1,12 @@
 {
   "name": "projectleuc",
-  "owner": { "name": "Project LEUC", "url": "https://projectleuc.com" },
+  "owner": {
+    "name": "Project LEUC",
+    "url": "https://projectleuc.com"
+  },
+  "metadata": {
+    "description": "Project LEUC tools for Claude Code: publish Blender add-on versions and answer bug reports."
+  },
   "plugins": [
     {
       "name": "projectleuc",
